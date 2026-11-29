@@ -47,6 +47,20 @@ Steps: **D1** SEO · **D2** images · **D3** legal · **D4** cookies
   instead. This is legal liability, not a wording preference.
 - **AI disclosure** where user content reaches a model, including whether it is
   used for training.
+- **Marketing email follows CAN-SPAM** (and GDPR/PECR consent for EU or UK
+  recipients). It applies to any email that promotes the product: newsletters,
+  win-back, "new feature" blasts. Receipts, password resets and other
+  transactional mail are exempt, unless marketing is added to them.
+  - A working **unsubscribe link** in every marketing email, with no login
+    required, honoured within 10 business days. Gmail and Yahoo also require
+    the one-click `List-Unsubscribe` and `List-Unsubscribe-Post` headers from
+    bulk senders, or the mail is filtered.
+  - The opt-out is **stored server-side and checked by every send path**: the
+    cron job, the drip sequence, the admin "send to all" button. Grep every
+    call to the email provider and confirm each one reads the flag. A send
+    path that skips it keeps mailing people who opted out.
+  - A **physical postal address** in the footer (a PO box or registered-agent
+    address is fine) and a From name and subject line that are not misleading.
 
 ## D4 — Cookie consent
 
