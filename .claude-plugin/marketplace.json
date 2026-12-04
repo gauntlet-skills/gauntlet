@@ -8,7 +8,7 @@
     {
       "name": "gauntlet",
       "source": "./plugins/gauntlet",
-      "description": "Build a production-grade app with an AI agent, review each change, then harden it before launch. Three independent commands: /gauntlet:build turns a plain-English idea into ~16 numbered build prompts with verifiable checkpoints. /gauntlet:review runs a diff-scoped multi-agent code review with adversarial verification (expensive - spawns many subagents). /gauntlet:harden runs the A-G pre-launch audit cascade. Run any one on its own. Includes the 144-item web rubric, 162-item mobile rubric, a CLI primer for non-developers, and a worked example. Every gate is proven able to fail before it is trusted.",
+      "description": "Build a production-grade app with an AI agent, review each change, then harden it before launch. Three independent commands: /gauntlet:build turns a plain-English idea into ~16 numbered build prompts with verifiable checkpoints. /gauntlet:review runs a diff-scoped multi-agent code review with adversarial verification (expensive - spawns many subagents). /gauntlet:harden runs the A-G pre-launch audit cascade, plus an opt-in pentest phase (P) that proves each exploit before fixing it. Run any one on its own. Includes the 144-item web rubric, 162-item mobile rubric, a CLI primer for non-developers, and a worked example. Every gate is proven able to fail before it is trusted.",
       "version": "0.1.0"
     }
   ]
