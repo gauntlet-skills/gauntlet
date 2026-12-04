@@ -1,5 +1,7 @@
 GAUNTLET
-Build with AI. Review every change. Prove it's ready to ship. Can be used after the build plugin or on an existing app built without it.
+Build with AI. Review every change. Prove it's ready to ship.
+
+Review, Harden and Harden's opt-in pentest work on any app, whether you built it with the Build skill or without it.
 
 A production-readiness workflow for building with AI
 
